@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WanderLog | Document your Travel Jouney!</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header>
+
+            <div id="logo">
+
+                <img src="WanderLog-Logo.png" alt="WanderLog Logo" class="logo-img">
+
+            </div>
+
+            <button id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav id="navbar">
+
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#featured-section">Latest Stories</a></li>
+                    <li><a href="#explore">Explore</a></li>
+                    <li><a href="#write-story">Write Story</a></li>
+                    <li><a href="#about-us">About Us</a></li>
+                    <li><a href="#contact-us">Contact Us</a></li>
+                </ul>
+
+            </nav>
+
+    </header>
+
+    <section id="home">
+
+        <div class="tourist-img">
+
+            <img src="Booking_an_Around_the_World_Trip_on_ANA.png" alt="Tourist-guide" class="image1">
+
+        </div>
+
+        <div class="details">
+            
+            <div class="home-content">
+
+             <div class="line"></div>
+
+             <div class="content">
+
+                 <h1 class="heading">Wandering</h1>
+                 <p class="tagline">Every journey has a story!</p>
+
+             </div>
+
+            </div>
+
+            <div class="button-container">
+                
+                <button class="button" id="start-exploring-btn" data-scroll-target="#featured-section">Start Exploring</button>
+                <button class="button1" id="write-story-btn" data-scroll-target="#write-story">Write your story</button>
+            
+            </div>
+
+        </div>
+
+    </section>
+    
+    <section id="featured-section">
+
+    <div class="featured">
+            
+            <h2>🌍 Featured Destinations</h2>
+            
+            <ul class="destination-list">
+                <li>📍 Japan</li>
+                <li>📍 Italy</li>
+                <li>📍 Switzerland</li>
+    
+            </ul>
+
+            <a href="#explore" class="stories-link">
+                Latest Travel Stories →
+            </a>
+
+    </div>
+
+    </section>
+
+    <section id="explore">
+        
+        <div class="explore-controls">
+
+            <input
+                type="text"
+                placeholder="🔍 Search destinations..."
+                class="search-box"
+                id="search-box">
+
+            <select class="filter" id="continent-filter">
+                <option>All Continents</option>
+                <option>Asia</option>
+                <option>Europe</option>
+                <option>Africa</option>
+                <option>North America</option>
+                <option>South America</option>
+                <option>Australia</option>
+            </select>
+
+        </div>
+
+        <div class="cards-container" id="cards-container">
+
+            <div class="place" data-continent="Asia">
+
+                <img class="place-img" src="Tokyo.png" alt="Tokyo, Japan">
+
+                <h2 class="place-name">📍 Tokyo, Japan</h2>
+                <p class="place-description">Cherry blossoms, bustling streets, and peaceful temples—
+                Tokyo offers the perfect mix of tradition and modern life.</p>
+                <span class="place-rating">⭐⭐⭐⭐⭐</span>
+
+                <p class="read-more">Read Story →</p>
+                <p class="save-story">❤️Save the story!</p>
+
+            </div>
+
+            <div class="place" data-continent="Europe">
+
+                <img class="place-img" src="INTERLAKEN.png" alt="Interlaken, Switzerland">
+
+                <h2 class="place-name">📍 Interlaken, Switzerland</h2>
+                <p class="place-description">Snow-capped mountains, crystal-clear lakes, and unforgettable
+                train journeys through the Alps.</p>
+                <span class="place-rating">⭐⭐⭐⭐☆</span>
+
+                <p class="read-more">Read Story →</p>
+                <p class="save-story">❤️Save the story!</p>
+
+            </div>
+
+             <div class="place" data-continent="Europe">
+
+                <img class="place-img" src="Venice.png" alt="Venice, Italy">
+
+                <h2 class="place-name">📍 Venice, Italy</h2>
+                <p class="place-description">Get lost in charming canals, enjoy authentic Italian cuisine,
+                and watch the sunset from a gondola.</p>
+                <span class="place-rating">⭐⭐⭐⭐⭐</span>
+
+                <p class="read-more">Read Story →</p>
+                <p class="save-story">❤️Save the story!</p>
+
+            </div>
+
+            <div class="place" data-continent="Europe">
+
+                <img class="place-img" src="Paris.png" alt="Paris, France">
+
+                <h2 class="place-name">📍 Paris, France</h2>
+                <p class="place-description">A city filled with art, cafés, history, and iconic landmarks.
+                Perfect for first-time travelers.</p>
+                <span class="place-rating">⭐⭐⭐⭐☆</span>
+
+                <p class="read-more">Read Story →</p>
+                <p class="save-story">❤️Save the story!</p>
+
+            </div>
+
+             <div class="place" data-continent="Europe">
+
+                <img class="place-img" src="Reykjavik.png" alt="Reykjavik, Iceland">
+
+                <h2 class="place-name">📍 Reykjavik, Iceland</h2>
+                <p class="place-description">Witness the Northern Lights, relax in geothermal lagoons,
+                and explore breathtaking waterfalls.</p>
+                <span class="place-rating">⭐⭐⭐⭐⭐</span>
+
+                <p class="read-more">Read Story →</p>
+                <p class="save-story">❤️Save the story!</p>
+
+            </div>
+
+        </div>
+
+        <div class="cards-dots" id="cards-dots"></div>
+
+    </section>
+
+    <section id="write-story">
+
+    <div class="story-header">
+        <h2>Travel Stories ✈️</h2>
+        <p>Share your adventures with fellow explorers.</p>
+    </div>
+
+    <form class="story-container" id="story-form">
+
+        <!-- Title -->
+        <label for="title">Title: </label>
+        <input id="title" type="text" placeholder="Enter your Story title" required>
+
+        <!-- Destination -->
+        <label for="destination">Destination: </label>
+        <input id="destination" type="text" placeholder="Enter your destination" required>
+
+        <!-- Category -->
+        <label for="category">Category: </label>
+        <select id="category" required>
+            <option value="" disabled selected>Select a category</option>
+            <option value="Adventure">Adventure</option>
+            <option value="culture">Culture</option>
+            <option value="nature">Nature</option>
+            <option value="food">Food</option>
+        </select>
+
+        <!-- Cover Image -->
+        <label for="image">Cover Image: </label>
+        <input type="file" id="cover-image" accept="image/*">
+
+        <!-- Story -->
+        <label for="your-story">Your Story: </label>
+        <textarea id="your-story"
+        placeholder="Share your thoughts or travel story..." required></textarea>
+
+        <!-- Publish Button -->
+        <button type="submit" class="story-btn">Publish Story</button>
+
+        <div class="form-message" id="story-message"></div>
+
+    </form>
+
+</section>
+
+<section id="published-stories">
+
+    <div class="story-header">
+        <h2>📖 Published Stories</h2>
+        <p>Real journeys, shared by real explorers.</p>
+    </div>
+
+    <div class="stories-grid" id="stories-grid"></div>
+
+</section>
+
+<section id="about-us">
+
+    <h1 class="about-us">About Us: </h1>
+
+    <div class="about-card">
+
+        <h1 class="about-heading">🌿 Who we are: 
+        </h1>
+
+        <p class="about-content">WanderLog is more than just a travel website—it's a home for explorers, storytellers, 
+            and dreamers who believe that every journey leaves behind unforgettable memories. 
+            We created this platform for people who love discovering new places, experiencing different cultures,
+            and sharing the moments that make traveling so special. 
+            Whether you're planning your very first trip or you've already explored countless destinations, 
+            WanderLog gives you a space to document your adventures, connect with fellow travelers, and inspire others to step outside their comfort zones.
+            Every story shared here becomes a part of a growing community that celebrates curiosity, exploration, 
+            and the joy of seeing the world through different perspectives.</p>
+    </div>
+
+    <div class="about-card">
+
+        <h1 class="about-heading">🌍 Our Mission: 
+        </h1>
+
+        <p class="about-content">Our mission is to build a global community of like-minded travelers who share a passion for exploring the world 
+            and creating meaningful experiences. We believe that travel is more than visiting famous landmarks—it's about meeting new people, 
+            learning from different cultures, embracing diverse traditions, and creating memories that last a lifetime. 
+            Through WanderLog, we aim to provide a platform where travelers can exchange authentic stories, helpful tips, 
+            and honest recommendations while encouraging others to embark on their own adventures. 
+            By bringing people together through shared experiences, we hope to inspire confidence, curiosity, 
+            and a lifelong love for discovering the beauty our world has to offer.</p>
+    </div>
+
+    <div class="about-card">
+
+        <h1 class="about-heading">✨ Why WanderLog Exists:
+        </h1>
+
+        <p class="about-content">WanderLog exists because every traveler has a unique story worth telling. 
+            While countless websites focus only on destinations and tourist attractions, we wanted to create a platform that highlights the people 
+            behind the journeys—the emotions, challenges, unforgettable moments, and life lessons that make every adventure meaningful. 
+            Our goal is to encourage travelers to preserve their memories, inspire future explorers, and build genuine connections through storytelling. 
+            Whether it's watching the sunrise over a mountain, wandering through hidden streets, or trying local food for the first time, 
+            these experiences deserve to be remembered and shared. WanderLog is here to ensure that every journey, no matter how big or small, 
+            has a place to live on and inspire the next adventure.</p>
+    </div>
+
+
+</section>
+
+<section id="contact-us">
+
+    <h1 class="form">Contact Us</h1>
+
+    <form class="contact-us" id="contact-form">
+
+        <label for="name">Name: </label>
+        <input type="text" id="name" placeholder="Enter your name" required>
+
+        <label for="email">Email: </label>
+        <input type="email" id="email" placeholder="Enter your email" required>
+
+        <label for="subject">Subject: </label>
+        <input type="text" id="subject" placeholder="What is it about?" required>
+
+        <label for="travel-type">Travel type: </label>
+        <select id="travel-type" required>
+            <option value="solo">Solo</option>
+            <option value="family">Family</option>
+            <option value="friends">Friends</option>
+        </select>
+
+        <label for="interest">Interested in: </label>
+         <select id="interest" required>
+            <option value="travel-tip">Travel tips</option>
+            <option value="collaborations">Collaborations</option>
+            <option value="feedback">Feedback</option>
+        </select>
+
+        <label for="message">Message: </label>
+        <textarea id="message"
+        placeholder="Leave a message..." required></textarea>
+
+        <button type="submit" class="contact-btn">Send Message</button>
+
+        <div class="form-message" id="contact-message"></div>
+
+    </form>
+
+</section>
+
+<section id="footer">
+
+    <img src="WanderLog-logo.png" class="footer-logo">
+
+    <p class="footer-text">
+        From destinations to memories.
+    </p>
+
+    <div class="footer-links">
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+        <a href="#">X</a>
+        <a href="#contact-us">Contact</a>
+    </div>
+
+    <hr>
+
+    <p class="copyright">
+        © 2026 WanderLog. Every journey has a story.
+    </p>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+
+
+</html>
